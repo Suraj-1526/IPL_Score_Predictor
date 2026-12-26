@@ -57,3 +57,7 @@ predict_score(
 ```
 
 Returns the predicted final score as an integer.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
