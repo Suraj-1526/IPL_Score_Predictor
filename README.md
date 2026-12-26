@@ -37,7 +37,7 @@ pip install -r requirements.txt
 Open the notebook:
 
 ```bash
-jupyter notebook "Code(IPYNB) File.ipynb"
+jupyter notebook IPL_Score_Predictor.ipynb
 ```
 
 ## How to Use
